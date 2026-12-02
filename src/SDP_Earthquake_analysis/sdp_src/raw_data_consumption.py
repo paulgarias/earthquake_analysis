@@ -62,7 +62,6 @@ source_schema = StructType([
     "Earthquake data from USGS
     - raw data is streamed via autoloader in frm the raw volume
     """
-
 )
 def sdp_earthquake_source_data():
     bronze_source = (
